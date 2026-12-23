@@ -1,4 +1,4 @@
-module github.com/seadawy/GoFirstStep
+module github.com/seadawy/EventTicketingGo
 
 go 1.26.5
 

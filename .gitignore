@@ -1,0 +1,6 @@
+srs.docx
+*.test
+go.work
+go.work.sum
+.env
+.vscode/
